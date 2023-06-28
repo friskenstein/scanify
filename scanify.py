@@ -14,10 +14,10 @@ if __name__ == '__main__':
                         help='block size')
     parser.add_argument('-c', '--constant', metavar='constant', type=int, default=25,
                         help='constant')
-    parser.add_argument('-q', '--quality', metavar='quality', type=int, default=30,
+    parser.add_argument('-q', '--quality', metavar='quality', type=int, default=70,
                         help='JPEG quality (0-100, default: 70)')
-    parser.add_argument('-s', '--size', metavar='size', type=int, default=1920,
-                        help='maximum size for resizing (default: 1920)')
+    parser.add_argument('-s', '--size', metavar='size', type=int, default=1200,
+                        help='maximum size for resizing (default: 1200)')
     parser.add_argument('-g', '--gui', action='store_true',
                         help='show gui wth preview')
 
