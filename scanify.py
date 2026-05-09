@@ -1,3 +1,12 @@
+#!/usr/bin/env -S uv run
+# /// script
+# dependencies = [
+#   "opencv-python",
+#   "pillow",
+#   "pillow-heif",
+# ]
+# ///
+
 import argparse
 
 from imagepreview import ImagePreview
